@@ -6,7 +6,7 @@ My research interests include epidemiology, health inequalities, biostatistics, 
 
 ## Research portfolio
 
-[**Public health data analysis**](https://github.com/mostafaameri80genious-gif/public-health-data-analysis) · An appointment attendance demonstration using synthetic data. It includes data preparation in Python and Pandas, descriptive summaries in SQL and a logistic regression checked in both Python and R.
+[**Public health data analysis**](https://github.com/mostafaameri80genious-gif/public-health-data-portfolio) · An appointment attendance demonstration using synthetic data. It includes data preparation in Python and Pandas, descriptive summaries in SQL and a logistic regression checked in both Python and R.
 
 ## Professional development
 
